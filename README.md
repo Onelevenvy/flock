@@ -72,7 +72,7 @@ Flock is more than just a chat client. It's a comprehensive **multi-agent harnes
 * **VNC Streaming**: Stream sandbox desktops directly into the UI via WebSockets for full visual inspection of the running environment.
 
 ### 🔌 MCP & Scheduled Tasks
-* **MCP (Model Context Protocol)**: Connect to third-party MCP servers once; all assistants and workflows automatically inherit the newly exposed schemas and tools.
+* **MCP (Model Context Protocol)**: Connect to third-party MCP servers once; all assistants and workflows automatically inherit the newly exposed schemas and tools. Example: [connect Floo](docs/mcp-floo.md), a remote Streamable HTTP MCP server for building and running production web apps.
 * **Scheduled Cron Tasks**: Set it once, the agent executes scheduled tasks on autopilot. Supports standard cron syntax for automated system maintenance, daily file aggregation, or report generation.
 
 ---
